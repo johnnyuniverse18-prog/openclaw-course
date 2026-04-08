@@ -7,7 +7,7 @@ export async function GET() {
     const filePath = path.join(
       process.cwd(),
       "protected-assets",
-      "operator-one-playbook.pdf"
+      "deep-claude-playbook.pdf"
     );
 
     const fileBuffer = await fs.readFile(filePath);
@@ -16,7 +16,7 @@ export async function GET() {
       status: 200,
       headers: {
         "Content-Type": "application/pdf",
-        "Content-Disposition": 'attachment; filename="operator-one-playbook.pdf"',
+        "Content-Disposition": 'attachment; filename="deep-claude-playbook.pdf"',
         "Cache-Control": "private, no-store, no-cache, must-revalidate",
       },
     });
