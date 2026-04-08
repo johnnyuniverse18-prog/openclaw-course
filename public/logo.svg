@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer diamond -->
+  <path d="M16 2 L30 16 L16 30 L2 16 Z" stroke="#c7a44c" stroke-width="1.2" fill="none" opacity="0.35"/>
+  <!-- Middle diamond -->
+  <path d="M16 8 L24 16 L16 24 L8 16 Z" stroke="#c7a44c" stroke-width="1.4" fill="none" opacity="0.7"/>
+  <!-- Inner diamond filled -->
+  <path d="M16 13 L19 16 L16 19 L13 16 Z" fill="#c7a44c"/>
+</svg>

@@ -7,6 +7,7 @@ export default function HomePage() {
         padding: "48px 24px 120px",
       }}
     >
+      {/* HERO */}
       <section
         style={{
           minHeight: "78vh",
@@ -25,7 +26,7 @@ export default function HomePage() {
               opacity: 0.95,
             }}
           >
-            Online and working
+            The Claude Workflow Playbook
           </p>
 
           <h1
@@ -39,10 +40,10 @@ export default function HomePage() {
               color: "#f3f0ea",
             }}
           >
-            Build AI that does
+            Learn Claude.
             <br />
             <span style={{ color: "#c7a44c", fontStyle: "italic" }}>
-              real work
+              Work differently.
             </span>
           </h1>
 
@@ -56,8 +57,8 @@ export default function HomePage() {
               fontWeight: 400,
             }}
           >
-            The playbook for turning AI into an operator with memory, tools,
-            workflows, and responsibilities.
+            The practical guide to using Claude &mdash; Projects, Cowork,
+            prompting, and real workflows that save hours every week.
           </p>
 
           <p
@@ -69,8 +70,8 @@ export default function HomePage() {
               lineHeight: 1.8,
             }}
           >
-            Not a chatbot. Not a prompt guide. A practical system for founders,
-            builders, and operators who want AI to become part of the workflow.
+            Not a list of prompts. A complete system for anyone who wants to
+            get serious about Claude &mdash; from setup to advanced automation.
           </p>
 
           <div
@@ -82,7 +83,7 @@ export default function HomePage() {
             }}
           >
             <a
-              href="pricing"
+              href="/pricing"
               style={{
                 display: "inline-block",
                 background: "#f3f0ea",
@@ -94,7 +95,7 @@ export default function HomePage() {
                 fontSize: 16,
               }}
             >
-              Get the Playbook — $19
+              Get the Playbook &mdash; $19
             </a>
 
             <a
@@ -111,12 +112,13 @@ export default function HomePage() {
                 background: "rgba(255,255,255,0.02)",
               }}
             >
-              See what’s inside
+              See what&apos;s inside
             </a>
           </div>
         </div>
       </section>
 
+      {/* WHAT THIS IS */}
       <section
         style={{
           paddingTop: 40,
@@ -153,7 +155,7 @@ export default function HomePage() {
                 color: "#f3f0ea",
               }}
             >
-              This is not a prompt guide.
+              Claude, used properly.
             </h2>
           </div>
 
@@ -166,9 +168,10 @@ export default function HomePage() {
                 marginTop: 0,
               }}
             >
-              It’s a system for turning AI into an operational layer inside your
-              workflow — with identity, memory, tools, execution logic, and
-              daily rhythms that make it useful over time.
+              Most people use Claude like a search engine. This playbook shows
+              you how to use it like a system &mdash; with Projects, persistent
+              memory, Cowork mode, and workflows built around how you actually
+              work.
             </p>
 
             <ul
@@ -180,15 +183,16 @@ export default function HomePage() {
                 fontSize: 17,
               }}
             >
-              <li>Identity design that changes behavior</li>
-              <li>Memory systems that persist context</li>
-              <li>Tool access and task execution</li>
-              <li>Operating rhythms that make AI useful daily</li>
+              <li>Claude Projects &amp; memory setup from scratch</li>
+              <li>Cowork mode and desktop automation</li>
+              <li>Prompting patterns that actually change outputs</li>
+              <li>Repeatable workflows for writing, research, and coding</li>
             </ul>
           </div>
         </div>
       </section>
 
+      {/* WHAT'S INSIDE */}
       <section id="inside" style={{ marginTop: 120 }}>
         <p
           style={{
@@ -199,7 +203,7 @@ export default function HomePage() {
             marginBottom: 18,
           }}
         >
-          What’s inside
+          What&apos;s inside
         </p>
 
         <div
@@ -211,34 +215,34 @@ export default function HomePage() {
         >
           {[
             {
-              label: "01 — 03",
-              title: "The Foundation",
-              body: "Why “hiring” an AI is fundamentally different from using one. Platform options. Identity, role design, and the behavioral layer that changes outcomes.",
+              label: "Part 01",
+              title: "Claude Setup",
+              body: "How to configure Claude properly from day one - model selection, system prompts, tone calibration, and the settings most people never touch.",
             },
             {
-              label: "04 — 05",
-              title: "The Systems",
-              body: "Memory architecture, tools, capabilities, and delegation. How to build an AI that gets smarter and more useful over time.",
+              label: "Part 02",
+              title: "Projects & Memory",
+              body: "A full walkthrough of Claude Projects: how to create them, what to store, how memory actually works, and why it changes everything about daily use.",
             },
             {
-              label: "06 — 08",
-              title: "The Relationship",
-              body: "Safety rails that are practical, not theoretical. The trust ladder, daily operating rhythms, and communication patterns that work.",
+              label: "Part 03",
+              title: "Cowork Mode",
+              body: "Claude Cowork is the most powerful feature most users ignore. This section covers file access, desktop automation, and multi-step task execution.",
             },
             {
-              label: "09",
-              title: "Coding Agents at Scale",
-              body: "Loops, parallel execution, and the operational infrastructure for running multiple coding agents at once.",
+              label: "Part 04",
+              title: "Prompting That Works",
+              body: "Not a list of 100 prompts. A handful of repeatable patterns - with examples - that consistently improve Claude output across any task.",
             },
             {
-              label: "10",
-              title: "The Workflow Layer",
-              body: "How to design systems that detect, triage, fix, and ship work autonomously — including the parts most people skip.",
+              label: "Part 05",
+              title: "Real Workflows",
+              body: "Copy-ready workflows for writing, research, coding review, and content creation. Each one built around how professionals actually use Claude.",
             },
             {
               label: "Templates",
-              title: "Copy & Customize",
-              body: "Identity docs, memory structures, safety rails, and setup logic you can adapt directly to your own AI system.",
+              title: "Ready to Use",
+              body: "System prompts, Project setup docs, and workflow templates you can drop straight into your Claude account and customize in minutes.",
             },
           ].map((item) => (
             <div
@@ -291,7 +295,9 @@ export default function HomePage() {
           ))}
         </div>
       </section>
-            <section style={{ marginTop: 120 }}>
+
+      {/* WHY THIS WORKS */}
+      <section style={{ marginTop: 120 }}>
         <div
           style={{
             display: "grid",
@@ -328,17 +334,12 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div
-            style={{
-              display: "grid",
-              gap: 18,
-            }}
-          >
+          <div style={{ display: "grid", gap: 18 }}>
             {[
-              "Built from real workflows, not recycled AI advice.",
-              "Clear and practical, without bloated course structure.",
-              "Fast to implement — designed for one focused afternoon.",
-              "Made for founders, operators, and builders who need AI to do real work.",
+              "Written specifically for Claude - not generic AI advice recycled from 2023.",
+              "Covers the features most tutorials skip: Projects, memory, Cowork, and automation.",
+              "Fast to read and apply - designed for one focused afternoon.",
+              "Built for professionals who use Claude daily and want to use it better.",
             ].map((line) => (
               <div
                 key={line}
@@ -357,6 +358,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* TESTIMONIALS */}
       <section style={{ marginTop: 120 }}>
         <p
           style={{
@@ -378,10 +380,10 @@ export default function HomePage() {
           }}
         >
           {[
-            "“This is the first AI guide that feels operational.”",
-            "“It helped me think about AI as a teammate, not just a tool.”",
-            "“Clean, practical, and immediately useful.”",
-            "“I changed my setup the same day.”",
+            "Finally a Claude guide that goes beyond basic prompting.",
+            "Set up Projects and Cowork mode properly for the first time - game changer.",
+            "Concise, practical, and worth 10x the price.",
+            "I restructured my entire Claude setup the same afternoon.",
           ].map((quote) => (
             <div
               key={quote}
@@ -400,13 +402,14 @@ export default function HomePage() {
                   margin: 0,
                 }}
               >
-                {quote}
+                &ldquo;{quote}&rdquo;
               </p>
             </div>
           ))}
         </div>
       </section>
 
+      {/* BOTTOM CTA */}
       <section
         style={{
           marginTop: 120,
@@ -432,9 +435,9 @@ export default function HomePage() {
                 color: "#f3f0ea",
               }}
             >
-              Ready to build AI
+              Ready to use Claude
               <br />
-              that actually works?
+              at full capacity?
             </h2>
 
             <p
@@ -446,8 +449,8 @@ export default function HomePage() {
                 maxWidth: 620,
               }}
             >
-              Get the playbook and start building an AI operator with memory,
-              tools, structure, and real responsibilities.
+              Get the playbook and unlock Projects, Cowork, and workflow
+              systems that make Claude genuinely useful every single day.
             </p>
           </div>
 
@@ -470,7 +473,7 @@ export default function HomePage() {
                   marginTop: 0,
                 }}
               >
-                The AI Operator Playbook
+                The Claude Workflow Playbook
               </p>
 
               <h3
@@ -495,7 +498,7 @@ export default function HomePage() {
               </p>
 
               <a
-                href="pricing"
+                href="/pricing"
                 style={{
                   display: "inline-block",
                   marginTop: 22,

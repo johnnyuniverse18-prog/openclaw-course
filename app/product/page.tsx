@@ -1,19 +1,27 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "The Claude Workflow Playbook | Deep Claude",
+  description:
+    "A practical guide to using Claude at full capacity — Projects, memory setup, Cowork mode, prompting patterns, and workflow templates for professionals.",
+};
+
 export default function ProductPage() {
   return (
     <main className="container page-shell">
       <section className="product-hero">
-        <p className="eyebrow">The AI Operator Playbook</p>
+        <p className="eyebrow">The Claude Workflow Playbook</p>
 
         <h1 className="serif-display product-title">
-          Build AI that can
+          Use Claude the way
           <br />
-          <span className="accent">operate</span>, not just respond.
+          <span className="accent">it was designed.</span>
         </h1>
 
         <p className="product-sub">
-          A practical PDF playbook for founders, builders, and operators who
-          want AI to become part of the workflow — with memory, tools, clear
-          responsibilities, and real output.
+          Most people use Claude like a smarter search engine. This playbook
+          shows you how to use it like a system — with Projects, persistent
+          memory, Cowork automation, and workflows that compound over time.
         </p>
       </section>
 
@@ -23,23 +31,24 @@ export default function ProductPage() {
           <h2 className="section-heading">Inside the playbook</h2>
 
           <ul className="feature-list">
-            <li>Full PDF playbook</li>
-            <li>System architecture breakdown</li>
-            <li>Identity, memory, and workflow structure</li>
-            <li>Templates and setup docs</li>
-            <li>Practical operating examples</li>
+            <li>Full PDF guide, Claude-specific from page one</li>
+            <li>Claude Projects setup and memory architecture</li>
+            <li>Cowork mode and desktop file automation</li>
+            <li>Prompting patterns with before/after examples</li>
+            <li>5 ready-to-use workflow templates</li>
+            <li>Future updates to this edition included</li>
           </ul>
         </div>
 
         <div className="soft-panel">
-          <p className="eyebrow">Who it’s for</p>
-          <h2 className="section-heading">Built for operators</h2>
+          <p className="eyebrow">Who it's for</p>
+          <h2 className="section-heading">Built for daily users</h2>
 
           <ul className="feature-list">
-            <li>Founders building lean teams</li>
-            <li>Creators using AI daily</li>
-            <li>Operators automating internal workflows</li>
-            <li>Builders who need AI to do real work</li>
+            <li>Writers and researchers using Claude for deep work</li>
+            <li>Developers integrating Claude into their toolchain</li>
+            <li>Operators automating repetitive knowledge work</li>
+            <li>Anyone who opens Claude every day and wants more from it</li>
           </ul>
         </div>
       </section>
@@ -47,37 +56,46 @@ export default function ProductPage() {
       <section className="product-grid-two section-space">
         <div>
           <p className="eyebrow">What it covers</p>
-          <h2 className="section-heading">A concise operating system</h2>
+          <h2 className="section-heading">Five focused sections</h2>
 
           <div className="stack-list">
             <div className="line-item">
-              <strong>Foundation</strong>
+              <strong>Claude Setup & Configuration</strong>
               <span>
-                Role, identity, boundaries, and the behavioral layer that
-                changes results.
+                Model selection, system prompts, tone calibration, and the
+                settings most users never find.
               </span>
             </div>
 
             <div className="line-item">
-              <strong>System Design</strong>
+              <strong>Projects & Persistent Memory</strong>
               <span>
-                Memory, tools, workflows, and how to make AI more reliable over
-                time.
+                How Claude Projects actually work, what to store, and how to
+                build a memory structure that persists across every session.
               </span>
             </div>
 
             <div className="line-item">
-              <strong>Operation</strong>
+              <strong>Cowork Mode</strong>
               <span>
-                Daily review loops, collaboration patterns, and how to work with
-                AI like an operator.
+                File access, multi-step task execution, and desktop automation
+                — the most powerful Claude feature most users have never opened.
               </span>
             </div>
 
             <div className="line-item">
-              <strong>Scale</strong>
+              <strong>Prompting Patterns</strong>
               <span>
-                Move from one useful AI assistant to a broader workflow layer.
+                A handful of high-leverage patterns — with real examples — that
+                consistently improve Claude's output across any type of task.
+              </span>
+            </div>
+
+            <div className="line-item">
+              <strong>Workflow Templates</strong>
+              <span>
+                Copy-ready setups for writing, research, code review, and
+                content creation. Drop them in and customize in minutes.
               </span>
             </div>
           </div>
@@ -88,12 +106,13 @@ export default function ProductPage() {
           <h2 className="price">$19</h2>
           <p className="price-sub">Instant access. No subscription.</p>
 
-          <a href="/pricing" className="primary-button">
+          <a href="/pricing" className="primary-button" style={{ display: "inline-block", marginTop: 8 }}>
             Get the Playbook
           </a>
 
           <p className="micro-copy">
-            Includes the PDF playbook and future minor updates to this edition.
+            Delivered as a PDF. Works with any Claude plan.
+            Future updates to this edition included.
           </p>
         </div>
       </section>
@@ -102,30 +121,47 @@ export default function ProductPage() {
         <p className="eyebrow">FAQ</p>
         <div className="faq-list">
           <div className="faq-item">
-            <h3>What format is the product in?</h3>
-            <p>A digital PDF playbook.</p>
+            <h3>What format is it in?</h3>
+            <p>
+              A digital PDF you can read on any device. No account or special
+              app required.
+            </p>
+          </div>
+
+          <div className="faq-item">
+            <h3>Do I need a paid Claude plan?</h3>
+            <p>
+              No. The core techniques work on any plan. Some features like
+              extended Projects storage perform best on Claude Pro, but you can
+              follow along and apply everything on a free account.
+            </p>
           </div>
 
           <div className="faq-item">
             <h3>Is this beginner-friendly?</h3>
             <p>
-              Yes — but it’s written for people who want to apply, not just
-              browse.
+              Yes — it starts from setup and builds up. But it's written for
+              people who want to apply, not just read. Expect to open Claude
+              alongside it.
             </p>
           </div>
 
           <div className="faq-item">
             <h3>Is this a course?</h3>
             <p>
-              No. It’s a concise operator manual designed to help you move fast.
+              No. It's a concise, structured guide designed to get you from
+              current setup to a properly configured Claude workflow in one
+              focused afternoon.
             </p>
           </div>
 
           <div className="faq-item">
-            <h3>Do I need OpenClaw?</h3>
+            <h3>I already use Claude daily. Will I learn anything new?</h3>
             <p>
-              No. The principles apply broadly, though the examples are useful
-              for agent-style workflows.
+              Almost certainly. The Cowork and Projects sections cover features
+              that most regular Claude users have never fully explored. If
+              you've never built a proper memory structure inside a Project,
+              there's significant value here.
             </p>
           </div>
         </div>

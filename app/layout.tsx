@@ -16,8 +16,9 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata = {
-  title: "Operator One",
-  description: "The AI Operator Playbook",
+  title: "Deep Claude — The Claude Workflow Playbook",
+  description:
+    "Learn how to use Claude properly. Projects, Cowork, prompting patterns, and real workflows that save hours every week. A practical guide for professionals.",
 };
 
 export default function RootLayout({
